@@ -12,4 +12,13 @@ public class HelloUtil {
         System.out.println(greet("Karthik"));
         System.out.println(greet(""));
     }
+    public static boolean isValidEmail(String email) {
+        if (email == null || email.isBlank()) {
+            return false;
+        }
+
+        String emailRegex = "^[A-Za-z0-9+_.-]+@(.+)$";
+        return email.matches(emailRegex);
+    }
+
 }
